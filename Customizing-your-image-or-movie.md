@@ -1,5 +1,3 @@
-#Customizing your image
-
 In the future, this tool will have built-in options for all of this, but for now, you'll have to do it yourself.
 
 **Setting map Boundaries**
